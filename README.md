@@ -2,7 +2,7 @@
 
 **Proposed live site: [maplineops.pages.dev](https://maplineops.pages.dev)** (Cloudflare Pages project `maplineops`)
 
-The central index for Mapline Ops, an independent studio that builds small, free browser tools for bookkeeping, tax paperwork, shipping, compliance forms, and makers. The hub lists all 9 live tools with plain-English descriptions, category filters (Finance & Tax, Operations & Logistics, Compliance & Forms, Makers & Local), links to each tool, its guides, its MIT source repository, and its optional one-time Pro Pack on Whop. It also hosts the studio-wide [privacy policy](privacy/index.html) and [terms of use](terms/index.html).
+The central index for Mapline Ops, an independent studio that builds small, free browser tools for bookkeeping, tax paperwork, shipping, compliance forms, and makers. The hub lists all 11 live tools with plain-English descriptions, category filters (Finance & Tax, Operations & Logistics, Compliance & Forms, Makers & Local), links to each tool, its guides, its MIT source repository, and its optional one-time Pro Pack on Whop. It also hosts the studio-wide [privacy policy](privacy/index.html) and [terms of use](terms/index.html).
 
 ![Mapline Ops hub](docs/desktop.png)
 
@@ -19,11 +19,17 @@ The central index for Mapline Ops, an independent studio that builds small, free
 | 7 | Packaging EPR & PPWR Calculator | https://maplineops-epr-rollup.pages.dev/ | $39 Reporting Pack | [packaging-epr-rollup](https://github.com/bkeiffer/packaging-epr-rollup) |
 | 8 | STR Occupancy Tax Split Reconciler | https://maplineops-str-tax.pages.dev/ | $29 Pro Pack | [str-occupancy-tax-reconciler](https://github.com/bkeiffer/str-occupancy-tax-reconciler) |
 | 9 | Funeral Home GPL & Case Builder | https://maplineops-gpl-builder.pages.dev/ | $39 Pro Pack | [funeral-gpl-builder](https://github.com/bkeiffer/funeral-gpl-builder) |
+| 10 | Amazon FBA Reimbursement CSV Auditor | https://maplineops-fba-auditor.pages.dev/ | $29 Recovery Pack | [fba-reimbursement-auditor](https://github.com/bkeiffer/fba-reimbursement-auditor) |
+| 11 | CRE CAM Reconciliation Calculator | https://maplineops-cam-calc.pages.dev/ | $39 Pro Pack | [cre-cam-calculator](https://github.com/bkeiffer/cre-cam-calculator) |
+
+## Featured bundle
+
+The home page carries a featured card for the [$99 Complete Operations & Finance Bundle](https://whop.com/checkout/ch_BAPAhcBV4YWCMTM/): six Pro Packs (Resale Certificate, Parcel DIM Recovery, Packaging EPR, STR Occupancy Tax, Statement Converter, Progress Billing) worth $174 combined, a $75 saving.
 
 ## Features
 
 - Editorial "field catalog" layout in the Modern Precision style: warm paper background, Fraunces headings, Plus Jakarta Sans body, JetBrains Mono labels.
-- Category filters that work with mouse and keyboard (arrow keys, Home, End), announce the result to screen readers, and support shareable `?category=` links. Without JavaScript, all 9 tools are shown.
+- Category filters that work with mouse and keyboard (arrow keys, Home, End), announce the result to screen readers, and support shareable `?category=` links. Without JavaScript, all 11 tools are shown.
 - Standalone `/privacy/` and `/terms/` pages in plain English.
 - `robots.txt` and `sitemap.xml`.
 - WCAG 2.1 AA: checked with axe-core at 1440, 1280, 768, 390, 360, and 320 px widths.
